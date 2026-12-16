@@ -342,14 +342,17 @@ HTML_CONTENT = """<!DOCTYPE html>
             border-radius: 8px;
             max-height: 150px;
             overflow-y: auto;
-            white-space: pre-wrap;
+            white-space: normal !important;
             word-wrap: break-word;
             font-family: 'Courier New', monospace;
             display: none;
+            text-align: left !important;
+            width: 100%;
         }
 
         .result-preview.active {
             display: block;
+            white-space: normal !important;
         }
 
         .info-banner {
