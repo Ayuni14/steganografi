@@ -67,6 +67,7 @@
             padding: 30px;
             box-shadow: var(--shadow);
             transition: all 0.3s ease;
+            text-align: left;
         }
 
         .card:hover {
@@ -298,9 +299,27 @@
             word-wrap: break-word;
             font-family: 'Courier New', monospace;
             display: none;
+            text-align: left !important;
+            width: 100%;
         }
 
-        .result-preview.active {
+        .result-preview strong {
+            display: block;
+            text-align: left !important;
+            width: 100%;
+            margin: 0 !important;
+            padding: 0 !important;
+        }
+
+        .result-preview span {
+            display: block;
+            text-align: left !important;
+            width: 100%;
+            margin: 0 !important;
+            padding: 0 !important;
+        }
+
+        .result-preview br {
             display: block;
         }
 
@@ -403,7 +422,7 @@
                 </form>
 
                 <div class="result-preview" id="result-preview">
-                    <strong style="text-align: left;" >Pesan yang ditemukan:</strong><br><br>
+                    <strong>Pesan yang ditemukan:</strong><br><br>
                     <span id="preview-text"></span>
                 </div>
 
