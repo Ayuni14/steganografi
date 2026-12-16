@@ -344,7 +344,7 @@ HTML_CONTENT = """<!DOCTYPE html>
             overflow-y: auto;
             white-space: normal !important;
             word-wrap: break-word;
-            font-family: 'Courier New', monospace;
+            font-family: "Google Sans", sans-serif;
             display: none;
             text-align: left !important;
             width: 100%;
