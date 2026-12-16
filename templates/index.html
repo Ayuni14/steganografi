@@ -297,6 +297,7 @@
             max-height: 150px;
             overflow-y: auto;
             word-wrap: break-word;
+            white-space: normal !important;
             font-family: 'Courier New', monospace;
             display: none;
             text-align: left !important;
@@ -547,7 +548,7 @@
                         document.getElementById('preview-text').textContent = data.pesan;
                         const resultPreview = document.getElementById('result-preview');
                         resultPreview.classList.add('active');
-                        resultPreview.style.whiteSpace = 'normal !important';
+                        resultPreview.style.whiteSpace = 'normal';
                         showMessage('message-baca', '✓ Pesan ditemukan!', 'success');
                     } else {
                         document.getElementById('result-preview').classList.remove('active');
