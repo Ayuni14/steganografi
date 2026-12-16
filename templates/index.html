@@ -547,7 +547,7 @@
                         document.getElementById('preview-text').textContent = data.pesan;
                         const resultPreview = document.getElementById('result-preview');
                         resultPreview.classList.add('active');
-                        resultPreview.style.whiteSpace = 'normal';
+                        resultPreview.style.whiteSpace = 'normal !important';
                         showMessage('message-baca', '✓ Pesan ditemukan!', 'success');
                     } else {
                         document.getElementById('result-preview').classList.remove('active');
