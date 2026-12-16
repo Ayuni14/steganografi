@@ -463,7 +463,7 @@ HTML_CONTENT = """<!DOCTYPE html>
         </div>
 
         <div style="text-align: center; color: var(--dark-gray); opacity: 0.7; font-size: 0.9em; margin-top: 50px;">
-            <p>💖 Made by Fathimah Ismaili dan Ayuni Maynisa</p>
+            <p> Made by Fathimah Ismaili dan Ayuni Maynisa</p>
         </div>
     </div>
 
@@ -573,7 +573,9 @@ HTML_CONTENT = """<!DOCTYPE html>
                 if (response.ok) {
                     if (data.ditemukan) {
                         document.getElementById('preview-text').textContent = data.pesan;
-                        document.getElementById('result-preview').classList.add('active');
+                        const resultPreview = document.getElementById('result-preview');
+                        resultPreview.classList.add('active');
+                        resultPreview.style.whiteSpace = 'normal';
                         showMessage('message-baca', '✓ Pesan ditemukan!', 'success');
                     } else {
                         document.getElementById('result-preview').classList.remove('active');
@@ -591,6 +593,7 @@ HTML_CONTENT = """<!DOCTYPE html>
             }
         });
     </script>
+
 </body>
 </html>"""
 
